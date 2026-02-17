@@ -1,0 +1,44 @@
+@use "./_colors.scss";
+
+@font-face {
+  font-family: "GolosText";
+  src: url("../assets/fonts/GolosText-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "GolosText";
+  src: url("../assets/fonts/GolosText-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+.font-regular {
+  font-weight: 400;
+  font-size: 14px;
+  color: colors.$black;
+}
+
+.font-medium {
+  font-weight: 500;
+  font-size: 24px;
+  color: colors.$black;
+}
+
+h1 {
+  @extend .font-medium;
+  font-size: 64px;
+}
+
+h2 {
+  @extend .font-medium;
+  font-size: 44px;
+}
+
+
+@mixin ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

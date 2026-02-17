@@ -1,0 +1,14 @@
+@use "./_media.scss";
+
+:root {
+  --header-height: 60px;
+  --product-width: 150px;
+  --product-height: 172px;
+
+
+  @include media.media-tablet {
+    --header-height: 80px;
+    --product-width: 290px;
+    --product-height: 256px;
+  }
+}

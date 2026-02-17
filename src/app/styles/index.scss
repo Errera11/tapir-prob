@@ -1,0 +1,26 @@
+@use "./_fonts.scss";
+@use "./_media.scss";
+@use "./_colors.scss";
+@use "./_layouts.scss";
+@use "./vars.scss";
+
+:root {
+  font-family: "GolosText";
+  font-weight: 500;
+
+  @extend .font-regular;
+}
+
+html,
+body,
+#__nuxt {
+  height: 100%;
+}
+
+#__nuxt {
+  position: relative;
+}
+
+body {
+  margin: 0;
+}

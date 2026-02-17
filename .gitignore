@@ -1,0 +1,35 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.DS_Store
+Thumbs.db
+.pnpm-store
+
+# Playwright/Cypress/Test reports
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+
